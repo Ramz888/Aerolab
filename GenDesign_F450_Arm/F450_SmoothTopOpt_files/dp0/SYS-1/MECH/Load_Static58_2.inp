@@ -1,0 +1,18 @@
+/com,****************************************************
+/com,*************** FINISHED SOLVE FOR LS 1 *************
+/com,****************************************************
+/com,******************* SOLVE FOR LS 2 OF 2 ****************
+/nopr
+/gopr
+nsub,1,1,1
+time,2.
+outres,erase
+outres,all,none
+outres,nsol,last
+outres,eangl,last
+outres,etmp,last
+outres,veng,last
+outres,nload,last  
+outres,strs,last
+outres,bkstr,last
+/SYS,"X:\ANSYS Inc\ANSYS Student\v261\\aisol\bin\winx64\Opti.exe" 51721 LOAD

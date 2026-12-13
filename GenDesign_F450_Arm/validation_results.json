@@ -1,0 +1,54 @@
+{
+  "ABS_Zminus": {
+    "safety_factor_min": 7.416409377094152, 
+    "elements": 49567, 
+    "total_deformation_max_mm": 1.2508811128132626, 
+    "reaction_force_total_N": 15.770930109071317, 
+    "total_mass_g": 54.424399915826847, 
+    "von_mises_max_MPa": 5.908519577592312, 
+    "status": "Solved", 
+    "material": "ABS_HighImpact", 
+    "reaction_force_Z_N": -15.770930109071307, 
+    "variant": "ABS_Zminus", 
+    "nodes": 12779
+  }, 
+  "ABS_Unrestricted": {
+    "safety_factor_min": 0.069929704476921428, 
+    "elements": 46223, 
+    "total_deformation_max_mm": 79.328936476046167, 
+    "reaction_force_total_N": 15.831934046501424, 
+    "total_mass_g": 48.499038851088841, 
+    "von_mises_max_MPa": 626.62927475207209, 
+    "status": "Solved", 
+    "material": "ABS_HighImpact", 
+    "reaction_force_Z_N": -15.831934046501424, 
+    "variant": "ABS_Unrestricted", 
+    "nodes": 12735
+  }, 
+  "PETG_Unrestricted": {
+    "safety_factor_min": 0.13628526272827407, 
+    "elements": 44448, 
+    "total_deformation_max_mm": 22.971402654329413, 
+    "reaction_force_total_N": 15.78772719723607, 
+    "total_mass_g": 53.151328766922319, 
+    "von_mises_max_MPa": 366.87752585318151, 
+    "status": "Solved", 
+    "material": "PETG_Standard", 
+    "reaction_force_Z_N": -15.787727197236045, 
+    "variant": "PETG_Unrestricted", 
+    "nodes": 12417
+  }, 
+  "PETG_Zminus": {
+    "total_mass_g": 60.163982201049244, 
+    "material": "PETG_Standard", 
+    "elements": 41637, 
+    "total_deformation_max_mm": 1.7398787354759027, 
+    "safety_factor_min": 7.661065232664078, 
+    "status": "Solved", 
+    "reaction_force_Z_N": -15.716447293695586, 
+    "von_mises_max_MPa": 6.526507539293316, 
+    "reaction_force_total_N": 15.716447293695598, 
+    "nodes": 11405, 
+    "variant": "PETG_Zminus"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "ABS_Zminus": {
+    "pct_kept": 27.458422004382243, 
+    "ds_mass_g": 45.440163299336618, 
+    "material": "ABS_HighImpact", 
+    "total_mass_g": 50.975502607090931, 
+    "stl_path": "c:\\Users\\Lenovo\\OneDrive\\Documents\\Aerolab\\GenDesign_F450_Arm\\stl_smooth\\ABS_Zminus_smooth.stl", 
+    "preserve_mass_g": 5.53533930775431
+  }, 
+  "ABS_Unrestricted": {
+    "pct_kept": 26.387492750565766, 
+    "ds_mass_g": 43.667912870390225, 
+    "material": "ABS_HighImpact", 
+    "total_mass_g": 49.203252178144538, 
+    "stl_path": "c:\\Users\\Lenovo\\OneDrive\\Documents\\Aerolab\\GenDesign_F450_Arm\\stl_smooth\\ABS_Unrestricted_smooth.stl", 
+    "preserve_mass_g": 5.53533930775431
+  }, 
+  "PETG_Unrestricted": {
+    "pct_kept": 23.010693288948875, 
+    "ds_mass_g": 46.952693174014129, 
+    "material": "PETG_Standard", 
+    "total_mass_g": 53.777820281633524, 
+    "stl_path": "c:\\Users\\Lenovo\\OneDrive\\Documents\\Aerolab\\GenDesign_F450_Arm\\stl_smooth\\PETG_Unrestricted_smooth.stl", 
+    "preserve_mass_g": 6.825127107619391
+  }, 
+  "PETG_Zminus": {
+    "pct_kept": 23.648628566827675, 
+    "ds_mass_g": 48.254382740295362, 
+    "material": "PETG_Standard", 
+    "total_mass_g": 55.07950984791475, 
+    "stl_path": "c:\\Users\\Lenovo\\OneDrive\\Documents\\Aerolab\\GenDesign_F450_Arm\\stl_smooth\\PETG_Zminus_smooth.stl", 
+    "preserve_mass_g": 6.825127107619391
+  }
+}
