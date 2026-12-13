@@ -1,0 +1,25 @@
+﻿# ANSYS solver results / scratch (large, regenerable)
+*.rst
+*.ist
+*.emat
+*.esav
+*.full
+*.db
+*.dat
+*.pack
+*.topo
+*.out
+*.err
+*.stat
+*.mntr
+*.lock
+_ProjectScratch/
+.*.backup/
+user_files/
+session_files/
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log

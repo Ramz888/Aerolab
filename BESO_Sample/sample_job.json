@@ -1,0 +1,15 @@
+{
+  "step_path": "C:\\Users\\Lenovo\\Downloads\\Base.step",
+  "work_dir": "c:\\Users\\Lenovo\\OneDrive\\Documents\\Aerolab\\BESO_Sample",
+  "material": "ABS_HighImpact",
+  "mesh_size_mm": 4.0,
+  "target_mass_ratio": 0.5,
+  "max_iterations": 5,
+  "fixed_faces": ["Face1"],
+  "loads": [
+    {
+      "faces": ["Face2"],
+      "force_N": 10.0
+    }
+  ]
+}

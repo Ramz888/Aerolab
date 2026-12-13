@@ -1,0 +1,82 @@
+{
+  "mesh": {
+    "design_space_elem_size_mm": 2.5, 
+    "min_member_size_mm": 5.0, 
+    "elements": 91338, 
+    "nodes": 19946
+  }, 
+  "variants": {
+    "ABS_Zplus": {
+      "status": "Solved", 
+      "design_space_orig_g": 165.1942809673898, 
+      "design_space_final_g": 49.11089799282658, 
+      "material": "ABS_HighImpact", 
+      "preserve_mass_g": 5.53533930775431, 
+      "design_space_pct_kept": 29.676560650055755, 
+      "total_optimized_mass_g": 54.646237300580893, 
+      "target_mass_pct": 26.0, 
+      "overhang": "Z+", 
+      "stress_limit_MPa": 21.91
+    }, 
+    "PETG_Zminus": {
+      "status": "Solved", 
+      "design_space_orig_g": 203.68615226076219, 
+      "design_space_final_g": 60.022118672922034, 
+      "material": "PETG_Standard", 
+      "preserve_mass_g": 6.825127107619391, 
+      "design_space_pct_kept": 29.415790021175933, 
+      "total_optimized_mass_g": 66.847245780541428, 
+      "target_mass_pct": 23.0, 
+      "overhang": "Z-", 
+      "stress_limit_MPa": 25.0
+    }, 
+    "ABS_Zminus": {
+      "status": "Solved", 
+      "design_space_orig_g": 165.1942809673898, 
+      "design_space_final_g": 54.516007390754787, 
+      "material": "ABS_HighImpact", 
+      "preserve_mass_g": 5.53533930775431, 
+      "design_space_pct_kept": 32.942741139999818, 
+      "total_optimized_mass_g": 60.051346698509093, 
+      "target_mass_pct": 26.0, 
+      "overhang": "Z-", 
+      "stress_limit_MPa": 21.91
+    }, 
+    "PETG_Unrestricted": {
+      "status": "Solved", 
+      "design_space_orig_g": 203.68615226076219, 
+      "design_space_final_g": 51.943855914685088, 
+      "material": "PETG_Standard", 
+      "preserve_mass_g": 6.825127107619391, 
+      "design_space_pct_kept": 25.456774806683253, 
+      "total_optimized_mass_g": 58.768983022304482, 
+      "target_mass_pct": 21.0, 
+      "overhang": "Unrestricted", 
+      "stress_limit_MPa": 25.0
+    }, 
+    "ABS_Unrestricted": {
+      "status": "Solved", 
+      "design_space_orig_g": 165.1942809673898, 
+      "design_space_final_g": 47.7434584571796, 
+      "material": "ABS_HighImpact", 
+      "preserve_mass_g": 5.53533930775431, 
+      "design_space_pct_kept": 28.850249098578139, 
+      "total_optimized_mass_g": 53.278797764933913, 
+      "target_mass_pct": 24.0, 
+      "overhang": "Unrestricted", 
+      "stress_limit_MPa": 21.91
+    }, 
+    "PETG_Zplus": {
+      "status": "Solved", 
+      "design_space_orig_g": 203.68615226076219, 
+      "design_space_final_g": 58.810892094405574, 
+      "material": "PETG_Standard", 
+      "preserve_mass_g": 6.825127107619391, 
+      "design_space_pct_kept": 28.822189070568687, 
+      "total_optimized_mass_g": 65.636019202024968, 
+      "target_mass_pct": 23.0, 
+      "overhang": "Z+", 
+      "stress_limit_MPa": 25.0
+    }
+  }
+}

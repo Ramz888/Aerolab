@@ -1,0 +1,21 @@
+{
+  "mesh": {
+    "elements": 73946, 
+    "element_size_mm": 4.0, 
+    "nodes": 15710
+  }, 
+  "variants": {
+    "ABS_Unrestricted": {
+      "status": "Solved", 
+      "design_space_orig_g": 367.38651719853476, 
+      "design_space_final_g": 27.021722259552849, 
+      "material": "ABS_HighImpact", 
+      "preserve_mass_g": 5.53533930775431, 
+      "design_space_pct_kept": 7.343592582147838, 
+      "total_optimized_mass_g": 32.557061567307159, 
+      "target_mass_pct": 8.0, 
+      "overhang": "Unrestricted", 
+      "stress_limit_MPa": 21.91
+    }
+  }
+}

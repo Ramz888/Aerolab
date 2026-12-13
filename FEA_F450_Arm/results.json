@@ -1,0 +1,75 @@
+{
+  "mesh": {
+    "element_order": "Linear", 
+    "elements": 75148, 
+    "element_size_mm": 2.5, 
+    "nodes": 21409
+  }, 
+  "unit_system": "StandardNMM", 
+  "materials": {
+    "PETG_Standard": {
+      "von_mises_unit": "MPa", 
+      "safety_factor_min": 2.712911595590656, 
+      "elastic_strain_max": 0.0087763729341776928, 
+      "mass_g": 49.730336787486308, 
+      "von_mises_avg_MPa": 2.255044733308858, 
+      "mass_raw": 0.049730336787486305, 
+      "von_mises_min_MPa": 0.011256323290132953, 
+      "reaction_moment_Nmm": {
+        "Y": -125.00000327438227, 
+        "X": -2711.4908941455183, 
+        "Z": -0.54750147080828448, 
+        "Total": 2714.3706765308452, 
+        "unit": "N mm"
+      }, 
+      "safety_factor_max": 15.0, 
+      "reaction_force_N": {
+        "Y": -15.81059093253868, 
+        "X": -2.3806767415063268e-08, 
+        "Z": -2.1433543260368504e-07, 
+        "Total": 15.810590932538682
+      }, 
+      "von_mises_max_MPa": 18.430383091460079, 
+      "total_deformation_max_mm": 11.572882601885535, 
+      "deformation_unit": "mm", 
+      "mass_unit": "kg", 
+      "vertical_deformation_Y_max_mm": 11.568709373474121, 
+      "vertical_deformation_Y_min_mm": -0.0015690744621679187
+    }, 
+    "ABS_HighImpact": {
+      "von_mises_unit": "MPa", 
+      "safety_factor_min": 2.4286517606547076, 
+      "elastic_strain_max": 0.0075022586559938794, 
+      "mass_g": 40.332477867016458, 
+      "von_mises_avg_MPa": 2.246003807782644, 
+      "mass_raw": 0.040332477867016457, 
+      "von_mises_min_MPa": 0.013070234478465982, 
+      "reaction_moment_Nmm": {
+        "Y": -125.00000537222807, 
+        "X": -2719.3578613304467, 
+        "Z": -0.55014173983287851, 
+        "Total": 2722.2293220775305, 
+        "unit": "N mm"
+      }, 
+      "safety_factor_max": 15.0, 
+      "reaction_force_N": {
+        "Y": -15.903077956889112, 
+        "X": 2.4920244550211135e-07, 
+        "Z": -8.0942960362095917e-08, 
+        "Total": 15.903077956889113
+      }, 
+      "von_mises_max_MPa": 18.0429325891445, 
+      "total_deformation_max_mm": 10.024102419698005, 
+      "deformation_unit": "mm", 
+      "mass_unit": "kg", 
+      "vertical_deformation_Y_max_mm": 10.020488739013672, 
+      "vertical_deformation_Y_min_mm": -0.001325580757111311
+    }
+  }, 
+  "geometry": {
+    "body_name": "FlameWheel_F450_Arm_Red|Mirror2", 
+    "volume_unit": "mm mm mm", 
+    "volume_cm3": 39.157745501957727, 
+    "volume_raw": 39157.745501957725
+  }
+}
